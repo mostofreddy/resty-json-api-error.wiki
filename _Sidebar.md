@@ -13,4 +13,4 @@ __Ejemplos__
 
 __API__
 
-[Clase Error](https://github.com/mostofreddy/resty-json-api-error/wiki/API---Class-Error)
+* [Clase Error](https://github.com/mostofreddy/resty-json-api-error/wiki/API---Class-Error)
