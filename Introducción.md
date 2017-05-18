@@ -1,12 +1,14 @@
 # Introducción
 
-## ¿Qué es JSON-API?
+Resty - JSON API Errors, es una librería PHP (agnostica a cualquier Framework) que permite estandarizar y serializar de forma fácil cualquier mensaje de error que pueda devolver una API Restfull, para ello utiliza el estándar JSON-API.
 
-JSON API es una especificación de cómo un cliente debe solicitar recursos a una API Rest y cómo un servidor debe responder a esas solicitudes.
+### ¿Qué es JSON-API?
+
+[JSON API](http://jsonapi.org) es una especificación de cómo un cliente debe solicitar recursos a una API Rest y cómo un servidor debe responder a esas solicitudes.
 
 JSON API está diseñado para minimizar tanto el número de solicitudes como la cantidad de datos transmitidos entre clientes y servidores. Esta eficiencia se logra sin comprometer la legibilidad, flexibilidad o detección.
 
-## ¿JSON-API Errors?
+### ¿JSON-API Errors?
 
 La especificación de [errores de JSON API](http://jsonapi.org/format/#errors) define objetos error para proporcionar información adicional acerca de los problemas encontrados durante un request pudiendo devolver uno o mas objetos dentro de un array.
 
