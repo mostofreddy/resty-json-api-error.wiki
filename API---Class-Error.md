@@ -151,3 +151,14 @@ $error = (new Error())
 //     ]
 // }
 ```
+
+### toArray
+
+Trasnforma el objeto Error a Array
+
+```php
+$error = (new Error())
+    ->setTitle("Custom error");
+
+echo print_r($error->toArray(), true);
+```
