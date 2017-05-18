@@ -1,5 +1,3 @@
-# Ejemplo basíco
-
 Para generar un mensaje simple basta con instanciar la clase Message y agregar el mensaje
 
 ```php
