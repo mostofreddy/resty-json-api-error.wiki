@@ -8,4 +8,5 @@ __Introducción__
 
 __Ejemplos__
 
-* [Básico](https://github.com/mostofreddy/resty-json-api-error/wiki/Ejemplo---B%C3%A1sico)
+* [Mensaje básico](https://github.com/mostofreddy/resty-json-api-error/wiki/Ejemplo---Mensaje-b%C3%A1sico)
+* [Mensaje con múltiples errores](https://github.com/mostofreddy/resty-json-api-error/wiki/Ejemplo---Mensaje-con-m%C3%BAltiples-errores)
