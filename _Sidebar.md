@@ -5,6 +5,7 @@ __Introducción__
 * [[Introducción]]
 * [¿Qué es JSON-API?](https://github.com/mostofreddy/resty-json-api-error/wiki/Introducci%C3%B3n#qu%C3%A9-es-json-api)
 * [¿JSON-API Error?](https://github.com/mostofreddy/resty-json-api-error/wiki/Introducci%C3%B3n#json-api-errors)
+* [[Instalación]]
 
 __Ejemplos__
 
