@@ -13,7 +13,7 @@ Resty - JSON API Errors, es una librería PHP (agnostica a cualquier Framework) 
 Versión estable
 ---------------
 
-0.1.0
+1.0.0
 
 Wiki Changelog
 --------------
@@ -21,3 +21,4 @@ Wiki Changelog
 * 2017-08-24: 
     * Actualiza api Error
     * Actualiza flags de estado 
+    * Actualiza versión estable
