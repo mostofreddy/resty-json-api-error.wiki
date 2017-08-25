@@ -162,3 +162,20 @@ $error = (new Error())
 
 echo print_r($error->toArray(), true);
 ```
+
+### set
+
+Agrega un parámetro custom
+
+```php
+$error = (new Error())
+    ->set("keyName", "value);
+
+// {
+//     "errors": [
+//         {
+//             "keyName": "value"
+//         }
+//     ]
+// }
+```
